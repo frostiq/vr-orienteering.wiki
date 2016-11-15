@@ -7,6 +7,7 @@ Main objective is creating a full featured virtual orienteering simulator. That 
 
 ## Site
 https://virtualo.org/
+https://steamcommunity.com/sharedfiles/filedetails/?id=604035651
 
 ## Stage
 Coming soon to Steam early access
