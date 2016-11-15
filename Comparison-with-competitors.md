@@ -1,4 +1,5 @@
 # Virtual-O
+started at June 2015
 
 ## Description
 Virtual-O is an independent game developed mainly for PC.
