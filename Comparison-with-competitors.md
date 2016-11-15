@@ -1,7 +1,32 @@
 # Virtual-O
 
 ## Description
-Virtual-O is an independent game developed mainly for PC. Main objective is creating a full featured virtual orienteering simulator.
+Virtual-O is an independent game developed mainly for PC.
+
+Main objective is creating a full featured virtual orienteering simulator. That will be used by orienteerers from hobby to top level to improve their map technique. But still usable for schools, scouts to learn map reading and orienteering if desired.
 
 ## Site
 https://virtualo.org/
+
+## Stage
+Coming soon to Steam early access
+
+## Review (old)
+http://www.vrfocus.com/2016/02/new-to-vr-grab-your-map-compass-for-virtual-o/
+
+## Features
+
+* realistic graphics (grass, trees, hills, fog...)
+* day-night cycle
+* custom courses
+
+## Disadvantages
+
+* only for PC
+* is not in production stage
+
+## Differences with our project
+
+* we are pursuing educational goals mainly
+* our project will be localized for Belarus (russian/belarusian languages)
+
