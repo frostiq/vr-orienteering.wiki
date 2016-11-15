@@ -17,6 +17,7 @@ http://www.vrfocus.com/2016/02/new-to-vr-grab-your-map-compass-for-virtual-o/
 ## Features
 
 * realistic graphics (grass, trees, hills, fog...)
+* detailed maps
 * day-night cycle
 * custom courses
 
