@@ -20,6 +20,7 @@ http://www.vrfocus.com/2016/02/new-to-vr-grab-your-map-compass-for-virtual-o/
 * detailed maps
 * day-night cycle
 * custom courses
+* direction disturbance
 
 ## Disadvantages
 
