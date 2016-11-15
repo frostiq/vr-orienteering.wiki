@@ -29,6 +29,7 @@ http://www.vrfocus.com/2016/02/new-to-vr-grab-your-map-compass-for-virtual-o/
 
 ## Differences with our project
 
+* we are developing for Android platform
 * we are pursuing educational goals mainly
 * our project will be localized for Belarus (russian/belarusian languages)
 
