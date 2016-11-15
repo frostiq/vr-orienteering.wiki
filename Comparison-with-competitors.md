@@ -1,8 +1,7 @@
 # Virtual-O
-started at June 2015
-
+![logo](https://virtualo.org/wp-content/uploads/2016/04/virtualo_color.jpg)
 ## Description
-Virtual-O is an independent game developed mainly for PC.
+Virtual-O is an independent game developed mainly for PC started at June 2015.
 
 Main objective is creating a full featured virtual orienteering simulator. That will be used by orienteerers from hobby to top level to improve their map technique. But still usable for schools, scouts to learn map reading and orienteering if desired.
 
